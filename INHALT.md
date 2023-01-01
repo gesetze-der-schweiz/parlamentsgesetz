@@ -97,7 +97,6 @@
 - [Art. 67 · Informationsrechte](art-067.md)
 - [Art. 68 · Beizug der Bundesverwaltung](art-068.md)
 - [Art. 69 · Hausrecht](art-069.md)
-- [Art. 69a · Covid-19-Zertifikatspflicht im Parlamentsgebäude](art-069a.md)
 - [Art. 70 · Ausführungsbestimmungen](art-070.md)
 - [5. Titel: · Verfahren in der Bundesversammlung](weitere/5.-Titel.md)
 - [1. Kapitel: · Allgemeine Verfahrensbestimmungen](weitere/5.-Titel-1.-Kapitel.md)
