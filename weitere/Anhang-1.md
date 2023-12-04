@@ -1,4 +1,4 @@
-## Anhang
+## Anhang 1
 
 (Art. 172)
 
@@ -17,5 +17,3 @@ Folgende Erlasse werden aufgehoben:
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-
-…
