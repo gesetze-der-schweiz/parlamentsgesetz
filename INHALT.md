@@ -15,7 +15,6 @@
 - [Art. 8 · Amtsgeheimnis](art-008.md)
 - [Art. 9 · Einkommen und Entschädigungen](art-009.md)
 - [Art. 10 · Pflicht zur Sitzungsteilnahme](art-010.md)
-- [Art. 10a · Teilnahme an Abstimmungen im Nationalrat in Abwesenheit wegen Covid-19](art-010a.md)
 - [Art. 11 · Offenlegungspflichten](art-011.md)
 - [Art. 11a · Ausstand](art-011a.md)
 - [Art. 12 · Unabhängigkeit gegenüber ausländischen Staaten](art-012.md)
