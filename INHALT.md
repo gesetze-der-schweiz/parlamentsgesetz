@@ -129,7 +129,7 @@
 - [Art. 92 · Beschlussfassung in der Einigungskonferenz](art-092.md)
 - [Art. 93 · Behandlung des Einigungsantrags in den Räten](art-093.md)
 - [Art. 94 · Differenzregelung beim Voranschlag und bei den Nachtragskrediten](art-094.md)
-- [Art. 94a · Differenzregelung bei der Legislaturplanung und beim Finanzplan](art-094a.md)
+- [Art. 94a · Differenzregelung bei der Legislaturplanung, beim Finanzplan und bei den Planungsgrössen im Voranschlag](art-094a.md)
 - [Art. 95 · Differenzregelung für besondere Fälle](art-095.md)
 - [3. Kapitel: · Verfahren bei Volksinitiativen](weitere/5.-Titel-3.-Kapitel.md)
 - [1. Abschnitt: · Volksinitiative auf Totalrevision der Bundesverfassung](weitere/5.-Titel-3.-Kapitel-1.-Abschnitt.md)
