@@ -47,6 +47,7 @@
 - [1. Kapitel: · Allgemeines](weitere/4.-Titel-1.-Kapitel.md)
 - [Art. 31 · Organe](art-031.md)
 - [Art. 32 · Sitz der Bundesversammlung](art-032.md)
+- [Art. 32a · Virtuell durchgeführte Ratssitzungen](art-032a.md)
 - [Art. 33 · Einberufung](art-033.md)
 - [Art. 33a · Verschiebung oder vorzeitige Beendigung einer Session](art-033a.md)
 - [2. Kapitel: · Nationalrat und Ständerat](weitere/4.-Titel-2.-Kapitel.md)
